@@ -1,0 +1,21 @@
+{
+  "name": "teamhub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Private team hub: money in/out, buying plans, notes, files and an AI prompt library.",
+  "scripts": {
+    "dev": "node scripts/dev-server.js",
+    "test": "node test/api.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "@vercel/blob": "^2.3.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
